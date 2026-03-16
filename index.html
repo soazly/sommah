@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Devocional Diário | Ministério SOMMAH</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--fundo:#f4efe3;
+--card:#ffffff;
+
+--dourado:#c6a756;
+--azul:#2f5c8f;
+--azulClaro:#4f7ab0;
+
+--texto:#2b2b2b;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:var(--fundo);
+font-family:'Open Sans', sans-serif;
+color:var(--texto);
+
+}
+
+/* MENU */
+
+header{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:15px 40px;
+
+background:white;
+
+border-bottom:3px solid var(--dourado);
+
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:10px;
+
+}
+
+.logo img{
+width:55px;
+}
+
+.logo h1{
+
+font-family:'Cinzel';
+color:var(--azul);
+
+}
+
+nav a{
+
+text-decoration:none;
+color:var(--texto);
+margin-left:20px;
+
+font-weight:600;
+
+}
+
+/* HERO */
+
+.hero{
+
+text-align:center;
+padding:60px 20px;
+
+}
+
+.hero h2{
+
+font-family:'Cinzel';
+font-size:40px;
+color:var(--azul);
+
+}
+
+/* DEVOCIONAL */
+
+.devocional{
+
+max-width:900px;
+margin:auto;
+
+background:var(--card);
+
+padding:40px;
+
+border-radius:10px;
+
+border:1px solid #e5dcc5;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+margin-top:40px;
+
+}
+
+.devocional h3{
+
+text-align:center;
+font-family:'Cinzel';
+color:var(--azul);
+
+}
+
+.decor{
+
+text-align:center;
+color:var(--dourado);
+margin:15px;
+
+}
+
+.capitulo{
+
+margin-top:20px;
+line-height:1.8;
+font-size:18px;
+
+}
+
+/* COMENTÁRIOS */
+
+.comentarios{
+
+max-width:900px;
+margin:40px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+border:1px solid #e5dcc5;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.comentarios h3{
+
+font-family:'Cinzel';
+color:var(--azul);
+text-align:center;
+
+}
+
+input,textarea{
+
+width:100%;
+padding:12px;
+
+margin-top:10px;
+
+border:1px solid #ddd;
+
+border-radius:6px;
+
+font-size:16px;
+
+}
+
+textarea{
+
+height:120px;
+
+}
+
+button{
+
+margin-top:10px;
+
+width:100%;
+
+padding:14px;
+
+border:none;
+
+background:var(--azul);
+
+color:white;
+
+font-size:16px;
+
+font-weight:bold;
+
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:var(--azulClaro);
+
+}
+
+.comentario{
+
+border-bottom:1px solid #eee;
+padding:15px 0;
+
+}
+
+.comentario strong{
+
+color:var(--dourado);
+
+}
+
+.comentario small{
+
+color:#777;
+font-size:13px;
+
+}
+
+.likeBtn{
+
+width:auto;
+margin-top:8px;
+padding:6px 14px;
+font-size:14px;
+background:#e4e6eb;
+color:#050505;
+
+}
+
+.likeBtn:hover{
+
+background:#d8dadf;
+
+}
+
+.likeBtn.curtido{
+
+background:#1877f2;
+color:white;
+
+}
+
+/* PAINEL */
+
+.painel{
+
+max-width:700px;
+margin:50px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+border:1px solid #e5dcc5;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.painel h3{
+
+font-family:'Cinzel';
+color:var(--azul);
+text-align:center;
+
+}
+
+footer{
+
+margin-top:60px;
+text-align:center;
+padding:25px;
+
+border-top:2px solid var(--dourado);
+
+background:white;
+
+font-family:'Cinzel';
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png">
+<h1>SOMMAH</h1>
+
+</div>
+
+<nav>
+
+<a href="#">Devocional</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Devocional Diário</h2>
+
+<p>"Nem só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."</p>
+
+</section>
+
+<section class="devocional">
+
+<h3 id="titulo">Capítulo do Dia</h3>
+
+<div class="decor">✡ ✡ ✡</div>
+
+<p id="texto" class="capitulo">
+Aqui aparecerá o devocional do dia.
+</p>
+
+</section>
+
+<section class="comentarios">
+
+<h3>Comentários</h3>
+
+<input id="nome" placeholder="Seu nome">
+
+<textarea id="comentario" placeholder="Compartilhe o que Deus falou com você"></textarea>
+
+<button onclick="comentar()">Publicar comentário</button>
+
+<div id="listaComentarios"></div>
+
+</section>
+
+<section class="painel">
+
+<h3>Atualizar Devocional</h3>
+
+<input id="livro" placeholder="Livro (Ex: João)">
+
+<input id="capitulo" placeholder="Capítulo (Ex: 3)">
+
+<textarea id="versiculo" placeholder="Cole o capítulo ou versículos"></textarea>
+
+<button onclick="salvar()">Atualizar Devocional</button>
+
+</section>
+
+<footer>
+
+Ministério SOMMAH • Som de Muitas Águas
+
+</footer>
+
+<script>
+
+let comentarios = JSON.parse(localStorage.getItem("comentarios")) || []
+
+function carregar(){
+
+let titulo = localStorage.getItem("titulo")
+let texto = localStorage.getItem("texto")
+
+if(titulo) document.getElementById("titulo").innerText = titulo
+if(texto) document.getElementById("texto").innerText = texto
+
+}
+
+/* NOVO DEVOCIONAL */
+
+function salvar(){
+
+let livro = document.getElementById("livro").value
+let capitulo = document.getElementById("capitulo").value
+let texto = document.getElementById("versiculo").value
+
+localStorage.setItem("titulo", livro + " " + capitulo)
+localStorage.setItem("texto", texto)
+
+/* limpar comentários e curtidas */
+
+localStorage.removeItem("comentarios")
+localStorage.removeItem("curtidasUsuario")
+
+comentarios = []
+
+carregar()
+mostrarComentarios()
+
+}
+
+/* COMENTAR */
+
+function comentar(){
+
+let nome = document.getElementById("nome").value
+let texto = document.getElementById("comentario").value
+
+if(nome == "" || texto == "") return
+
+let agora = new Date()
+
+let horario = agora.toLocaleString("pt-BR", {
+timeZone: "America/Sao_Paulo"
+})
+
+comentarios.push({
+
+nome,
+texto,
+horario,
+likes:0
+
+})
+
+localStorage.setItem("comentarios", JSON.stringify(comentarios))
+
+document.getElementById("nome").value=""
+document.getElementById("comentario").value=""
+
+mostrarComentarios()
+
+}
+
+/* MOSTRAR */
+
+function mostrarComentarios(){
+
+let area = document.getElementById("listaComentarios")
+
+area.innerHTML=""
+
+let curtidasUsuario = JSON.parse(localStorage.getItem("curtidasUsuario")) || []
+
+comentarios.forEach((c,index)=>{
+
+let curtido = curtidasUsuario.includes(index)
+
+area.innerHTML+=`
+
+<div class="comentario">
+
+<strong>${c.nome}</strong>
+<small> • ${c.horario}</small>
+
+<p>${c.texto.replace(/\n/g,"<br>")}</p>
+
+<button class="likeBtn ${curtido ? "curtido" : ""}" onclick="curtir(${index})" ${curtido ? "disabled":""}>
+
+👍 ${curtido ? "Curtido" : "Curtir"} (${c.likes})
+
+</button>
+
+</div>
+
+`
+
+})
+
+}
+
+/* CURTIR */
+
+function curtir(i){
+
+let curtidasUsuario = JSON.parse(localStorage.getItem("curtidasUsuario")) || []
+
+if(curtidasUsuario.includes(i)) return
+
+comentarios[i].likes++
+
+curtidasUsuario.push(i)
+
+localStorage.setItem("comentarios", JSON.stringify(comentarios))
+localStorage.setItem("curtidasUsuario", JSON.stringify(curtidasUsuario))
+
+mostrarComentarios()
+
+}
+
+carregar()
+mostrarComentarios()
+
+
+
+</script>
+
+
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyD2sc15eUl6N7CBCTkIgvERk_-ewAP1V9A",
+    authDomain: "ministerio-sommah.firebaseapp.com",
+    projectId: "ministerio-sommah",
+    storageBucket: "ministerio-sommah.firebasestorage.app",
+    messagingSenderId: "424082744499",
+    appId: "1:424082744499:web:8db1e72b29bd5d410afcc6",
+    measurementId: "G-14KWFCGYVQ"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
+</body>
+</html>
